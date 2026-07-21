@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# large intermediates — regenerate with scripts/gwpz_layers.py
+gwpz_raw/
+gwpz_outputs/
+*.tif
+layers.json
